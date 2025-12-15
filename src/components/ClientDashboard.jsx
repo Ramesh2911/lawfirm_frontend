@@ -499,6 +499,7 @@ const ScheduleAppointment = ({ caseDetails, onSubmit, onCancel }) => {
 };
 
 const ClientDashboard = ({ user, onLogout }) => {
+  
   const [cases, setCases] = useState([]);
   const [activeCase, setActiveCase] = useState(null);
   const [activeTab, setActiveTab] = useState("details");
@@ -651,7 +652,7 @@ const ClientDashboard = ({ user, onLogout }) => {
             <h1 className="text-xl font-bold text-primary">Client Dashboard</h1>
             <div className="flex items-center">
               <span className="mr-4 text-gray-600">
-                Welcome, {user.fullName || user.name || "Client"}
+                Welcome, {user.full_name || "Client"}
               </span>
               <button
                 onClick={onLogout}
